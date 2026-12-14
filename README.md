@@ -4,6 +4,14 @@ An Android assistive-awareness prototype for Deaf and hard-of-hearing users. It 
 
 **This is a capstone MVP, not a certified safety device or a finished accessibility product.** A successful build is not evidence of detection accuracy. Never depend on it for emergency warnings, traffic decisions, or infant monitoring.
 
+## Android preview
+
+| Listening controls | Sound preferences | Door alert |
+| --- | --- | --- |
+| ![Guardian and listening status](docs/echo1.jpg) | ![Sound categories](docs/echo3.jpg) | ![Door alert with a model score](docs/echo6.jpg) |
+
+These screens illustrate the app flow. A model score represents a prediction, and an alert still needs independent confirmation.
+
 ## Start here
 
 Open the unity-app project in Unity 6000.2.2f1 after running the pinned dependency fetch script in the Windows build section. This source distribution excludes generated builds, private audio and downloaded model/runtime binaries. Run the desktop preview for simulated events or build for a compatible Android phone to try live recognition. Check the [device test plan](docs/DEVICE_TESTS.md) before a demonstration.
